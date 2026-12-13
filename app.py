@@ -60,7 +60,7 @@ div.stButton > button:hover {
 
 model = joblib.load("House_price_model.pkl")
 
-data = pd.read_csv("data/Indian_House_Price_Dataset.csv")
+data = pd.read_csv("Indian_House_Price_Dataset.csv")
 
 # --------------------------------
 # 4. App heading
